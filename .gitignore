@@ -1,0 +1,8 @@
+*.exe
+*.o
+*.out
+*.layout
+*.depend
+bin/
+obj/
+*.cbp.user

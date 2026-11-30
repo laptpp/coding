@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的第一个网页</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f0f4f8;
+            padding-top: 100px;
+        }
+
+        h1 {
+            color: #333;
+        }
+        p {
+            font-size: 20px;
+            color: #666;
+        }
+
+        button {
+            padding: 12px 24px;
+            font-size: 16px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>欢迎来到我的网页！</h1>
+
+    <p id="message">这是一个简单的 JavaScript 网页。</p>
+
+    <button onclick="changeText()">点击我</button>
+
+    <script>
+        function changeText() {
+            document.getElementById("message").innerText = "你成功运行了 JavaScript！🎉";
+            document.body.style.backgroundColor = "#d4edda";
+        }
+    </script>
+
+</body>
+</html>
