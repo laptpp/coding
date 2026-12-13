@@ -1,8 +1,1 @@
-*.exe
-*.o
-*.out
-*.layout
-*.depend
-bin/
-obj/
-*.cbp.user
+前端/vue3/syt/
